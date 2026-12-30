@@ -123,7 +123,7 @@
     "formidable": "1.2.2",
     "fs-extra": "10.0.0",
     "gulp-connect": "5.7.0",
-    "html-minifier": "4.0.0",
+    "html-minifier": "5.6.4",
     "ignore": "5.1.8",
     "istanbul-middleware": "0.2.2",
     "jest-progress-bar-reporter": "1.0.21",
